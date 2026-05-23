@@ -1,0 +1,5 @@
+{
+  "@context": {
+    "track": "http://w3id.org/ogc/def/standards/moving-features/track"
+  }
+}

@@ -5,10 +5,13 @@ anyOf:
     - anyOf:
       - $ref: bblocks://ogc.geo.geodcat.stac.geodcat-stac-item
       - $ref: bblocks://ogc.geo.geodcat.stac.geodcat-stac-collection
-    - $ref: bblocks://ogc.domain.aerial-survey.survey-process-prov
-  - $ref: bblocks://ogc.geo.geodcat.geodcat-records
+    - $ref: bblocks://ogc.domain.aerial-survey.aerial-survey-metadata
 properties:
-  track:
-    $ref: bblocks://ogc.geo.moving-features.schema
+  "stac_extensions": {
+    "type": "array",
+    "contains": {
+      "const": "https://stac-extensions.github.io/aerial-survey/v0.0.1/schema.json"
+    }
+  }
 
 

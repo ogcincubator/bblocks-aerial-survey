@@ -1,0 +1,11 @@
+"$schema": https://json-schema.org/draft/2020-12/schema
+description: 'STAC metadata with DCAT mappings for Aerial surveys'
+allOf:
+  - $ref: bblocks://ogc.domain.aerial-survey.survey-process-prov
+  - $ref: bblocks://ogc.geo.geodcat.geodcat-records
+  - $ref: bblocks://ogc.sosa.features.observationCollection
+properties:
+  track:
+    $ref: bblocks://ogc.geo.moving-features.schema
+
+

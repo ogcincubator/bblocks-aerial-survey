@@ -1,7 +1,7 @@
 {
   "name": "STAC profile for Aerial Survey descriptions",
   "highlighted": true,
-  "abstract": "Describes aspects of aerial surveys to allow generated data to be understood",
+  "abstract": "STAC profile for Aerial survey",
   "status": "under-development",
   "dateTimeAddition": "2023-09-18T00:00:00Z",
   "itemClass": "schema",
@@ -16,7 +16,6 @@
     "DCAT",
     "profile",
     "Records",
-    "STAC",
-    "EarthCODE"
+    "STAC"
   ]
 }
