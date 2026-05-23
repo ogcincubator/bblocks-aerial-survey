@@ -2,12 +2,12 @@
   "name": "Aerial Survey Metadata",
   "abstract": "A building blocks architecture for supporting the description of aerial surveys and the data products generated\n",
   "description": "Aerial surveys have many facets that may impact the interpretation of the generated data and the ability to accurately re-survey. \n\nAccordingly this model supports both coarse and fine-grained descriptions of flight plans and systems.\n\nThe goal is to identify and re-use existing OGC standards that address common parts of the domain challenge.\n\nThis includes a detail description of an actual flight path using the moving features standard, which allows for correlation of changing conditions in time and space.\n\nMetadata using OGC API records, STAC and DCAT is enabled - and ISO or other metadata record models may be introduced as required,\n",
-  "modified": "2026-04-20T08:39:07.937158",
+  "modified": "2026-05-23T10:39:10.840221",
   "tooling": {
     "bblocks-postprocess": {
-      "commitId": "\"82fc8650df6a65be1e17f7c6440191f0b7c6ccff",
-      "shortCommitId": "\"82fc86",
-      "date": "2026-04-17T09:37:57+00:00\""
+      "commitId": "\"25abca22c897dd633f68c669e182ee84446aa519",
+      "shortCommitId": "\"25abca",
+      "date": "2026-05-21T23:39:18+00:00\""
     }
   },
   "gitRepository": "https://github.com/ogcincubator/bblocks-aerial-survey",
@@ -35,11 +35,11 @@
       "register": "ogc-incubator",
       "dependsOn": [
         "ogc.ogc-utils.prov",
-        "ogc.sosa.features.observationCollection",
-        "ogc.sosa.features.observation"
+        "ogc.sosa.features.observation",
+        "ogc.sosa.features.observationCollection"
       ],
       "version": "0.1",
-      "dateOfLastChange": "2026-04-20",
+      "dateOfLastChange": "2026-05-23",
       "sources": [],
       "scope": "dev",
       "tags": [
@@ -50,14 +50,14 @@
         "EarthCODE"
       ],
       "shaclShapes": {
+        "ogc.sosa.properties.observation": [
+          "https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/observation/shapes.shacl"
+        ],
         "ogc.geo.features.feature": [
           "https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl"
         ],
         "ogc.geo.features.featureCollection": [
           "https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl"
-        ],
-        "ogc.sosa.properties.observation": [
-          "https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/observation/shapes.shacl"
         ]
       },
       "ldContext": "https://ogcincubator.github.io/bblocks-aerial-survey/build/annotated/domain/aerial-survey/survey-process-prov/context.jsonld",
@@ -69,7 +69,6 @@
       "sourceLdContext": "https://ogcincubator.github.io/bblocks-aerial-survey/_sources/survey-process-prov/context.jsonld",
       "resolvedSchemaProperties": "https://ogcincubator.github.io/bblocks-aerial-survey/build/annotated/domain/aerial-survey/survey-process-prov/resolvedProperties.json",
       "sourceFiles": "https://ogcincubator.github.io/bblocks-aerial-survey/_sources/survey-process-prov/",
-      "rdfData": [],
       "validationPassed": true,
       "documentation": {
         "json-full": {
@@ -87,8 +86,8 @@
       }
     },
     {
-      "itemIdentifier": "ogc.domain.aerial-survey.stac-aerial-survey",
-      "name": "STAC profile for Aerial Survey descriptions",
+      "itemIdentifier": "ogc.domain.aerial-survey.aerial-survey-metadata",
+      "name": "Metadata properties for Aerial Survey descriptions",
       "highlighted": true,
       "abstract": "Describes aspects of aerial surveys to allow generated data to be understood",
       "status": "under-development",
@@ -96,36 +95,92 @@
       "itemClass": "schema",
       "register": "ogc-incubator",
       "version": "0.1",
-      "dateOfLastChange": "2026-04-20",
+      "dateOfLastChange": "2026-05-23",
+      "sources": [],
+      "scope": "dev",
+      "tags": [],
+      "shaclShapes": {
+        "ogc.geo.features.feature": [
+          "https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl"
+        ],
+        "ogc.api.records.v1.schemas.linkTemplate": [
+          "https://ogcincubator.github.io/bblocks-ogcapi-records/_sources/v1/schemas/linkTemplate/rules.shacl"
+        ],
+        "ogc.sosa.properties.observation": [
+          "https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/observation/shapes.shacl"
+        ],
+        "ogc.geo.features.featureCollection": [
+          "https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl"
+        ]
+      },
+      "dependsOn": [
+        "ogc.geo.moving-features.schema",
+        "ogc.geo.geodcat.geodcat-records",
+        "ogc.domain.aerial-survey.survey-process-prov",
+        "ogc.sosa.features.observationCollection"
+      ],
+      "ldContext": "https://ogcincubator.github.io/bblocks-aerial-survey/build/annotated/domain/aerial-survey/aerial-survey-metadata/context.jsonld",
+      "schema": {
+        "application/yaml": "https://ogcincubator.github.io/bblocks-aerial-survey/build/annotated/domain/aerial-survey/aerial-survey-metadata/schema.yaml",
+        "application/json": "https://ogcincubator.github.io/bblocks-aerial-survey/build/annotated/domain/aerial-survey/aerial-survey-metadata/schema.json"
+      },
+      "sourceSchema": "https://ogcincubator.github.io/bblocks-aerial-survey/_sources/aerial-survey-metadata/schema.yaml",
+      "sourceLdContext": "https://ogcincubator.github.io/bblocks-aerial-survey/_sources/aerial-survey-metadata/context.jsonld",
+      "resolvedSchemaProperties": "https://ogcincubator.github.io/bblocks-aerial-survey/build/annotated/domain/aerial-survey/aerial-survey-metadata/resolvedProperties.json",
+      "sourceFiles": "https://ogcincubator.github.io/bblocks-aerial-survey/_sources/aerial-survey-metadata/",
+      "validationPassed": true,
+      "documentation": {
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://ogcincubator.github.io/bblocks-aerial-survey/build/generateddocs/json-full/domain/aerial-survey/aerial-survey-metadata/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://ogcincubator.github.io/bblocks-aerial-survey/build/generateddocs/markdown/domain/aerial-survey/aerial-survey-metadata/index.md"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://ogcincubator.github.io/bblocks-aerial-survey/bblock/ogc.domain.aerial-survey.aerial-survey-metadata"
+        }
+      }
+    },
+    {
+      "itemIdentifier": "ogc.domain.aerial-survey.stac-aerial-survey",
+      "name": "STAC profile for Aerial Survey descriptions",
+      "highlighted": true,
+      "abstract": "STAC profile for Aerial survey",
+      "status": "under-development",
+      "dateTimeAddition": "2023-09-18T00:00:00Z",
+      "itemClass": "schema",
+      "register": "ogc-incubator",
+      "version": "0.1",
+      "dateOfLastChange": "2026-05-23",
       "sources": [],
       "scope": "dev",
       "tags": [
         "DCAT",
         "profile",
         "Records",
-        "STAC",
-        "EarthCODE"
+        "STAC"
       ],
       "shaclShapes": {
         "ogc.geo.features.feature": [
           "https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl"
         ],
-        "ogc.geo.features.featureCollection": [
-          "https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl"
+        "ogc.api.records.v1.schemas.linkTemplate": [
+          "https://ogcincubator.github.io/bblocks-ogcapi-records/_sources/v1/schemas/linkTemplate/rules.shacl"
         ],
         "ogc.sosa.properties.observation": [
           "https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/observation/shapes.shacl"
         ],
-        "ogc.api.records.v1.schemas.linkTemplate": [
-          "https://ogcincubator.github.io/bblocks-ogcapi-records/_sources/v1/schemas/linkTemplate/rules.shacl"
+        "ogc.geo.features.featureCollection": [
+          "https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl"
         ]
       },
       "dependsOn": [
-        "ogc.domain.aerial-survey.survey-process-prov",
         "ogc.geo.geodcat.stac.geodcat-stac-collection",
-        "ogc.geo.geodcat.geodcat-records",
-        "ogc.geo.moving-features.schema",
-        "ogc.geo.geodcat.stac.geodcat-stac-item"
+        "ogc.geo.geodcat.stac.geodcat-stac-item",
+        "ogc.domain.aerial-survey.aerial-survey-metadata"
       ],
       "ldContext": "https://ogcincubator.github.io/bblocks-aerial-survey/build/annotated/domain/aerial-survey/stac-aerial-survey/context.jsonld",
       "schema": {
@@ -136,7 +191,6 @@
       "sourceLdContext": "https://ogcincubator.github.io/bblocks-aerial-survey/_sources/stac-aerial-survey/context.jsonld",
       "resolvedSchemaProperties": "https://ogcincubator.github.io/bblocks-aerial-survey/build/annotated/domain/aerial-survey/stac-aerial-survey/resolvedProperties.json",
       "sourceFiles": "https://ogcincubator.github.io/bblocks-aerial-survey/_sources/stac-aerial-survey/",
-      "rdfData": [],
       "validationPassed": true,
       "documentation": {
         "json-full": {

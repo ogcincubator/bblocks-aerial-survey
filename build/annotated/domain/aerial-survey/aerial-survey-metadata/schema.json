@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "STAC metadata with DCAT mappings for Aerial surveys",
+  "allOf": [
+    {
+      "$ref": "https://ogcincubator.github.io/bblocks-aerial-survey/build/annotated/domain/aerial-survey/survey-process-prov/schema.json"
+    },
+    {
+      "$ref": "https://ogcincubator.github.io/geodcat-ogcapi-records/build/annotated/geo/geodcat/geodcat-records/schema.json"
+    },
+    {
+      "$ref": "https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/observationCollection/schema.json"
+    }
+  ],
+  "properties": {
+    "track": {
+      "$ref": "https://ogcincubator.github.io/bblocks-movingfeatures/build/annotated/geo/moving-features/schema/schema.json",
+      "x-jsonld-id": "http://w3id.org/ogc/def/standards/moving-features/track"
+    }
+  }
+}

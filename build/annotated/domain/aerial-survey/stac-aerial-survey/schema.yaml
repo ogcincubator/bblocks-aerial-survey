@@ -5,8 +5,9 @@ anyOf:
   - anyOf:
     - $ref: https://ogcincubator.github.io/geodcat-ogcapi-records/build/annotated/geo/geodcat/stac/geodcat-stac-item/schema.yaml
     - $ref: https://ogcincubator.github.io/geodcat-ogcapi-records/build/annotated/geo/geodcat/stac/geodcat-stac-collection/schema.yaml
-  - $ref: https://ogcincubator.github.io/bblocks-aerial-survey/build/annotated/domain/aerial-survey/survey-process-prov/schema.yaml
-- $ref: https://ogcincubator.github.io/geodcat-ogcapi-records/build/annotated/geo/geodcat/geodcat-records/schema.yaml
+  - $ref: https://ogcincubator.github.io/bblocks-aerial-survey/build/annotated/domain/aerial-survey/aerial-survey-metadata/schema.yaml
 properties:
-  track:
-    $ref: https://ogcincubator.github.io/bblocks-movingfeatures/build/annotated/geo/moving-features/schema/schema.yaml
+  stac_extensions:
+    type: array
+    contains:
+      const: https://stac-extensions.github.io/aerial-survey/v0.0.1/schema.json
