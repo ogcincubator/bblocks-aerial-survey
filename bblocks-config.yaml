@@ -23,10 +23,10 @@ identifier-prefix: ogc.domain.aerial-survey.
 # List of imports ("default" is an alias for the main OGC Building Blocks Register)
 imports:
   - default
-  - https://ogcincubator.github.io/bblocks-stac
-  - https://ogcincubator.github.io/bblocks-movingfeatures/
-  - https://opengeospatial.github.io/ogcapi-sosa/
-  - https://ogcincubator.github.io/geodcat-ogcapi-records
+  - '@ogc/stac'
+  - '@ogc/movingfeatures'
+  - '@ogc/ogcapi-sosa'
+  - '@ogc/geodcat-ogcapi-records'
 
 
 # Whether to enable the (highly experimental) downcompiling of JSON schemas to an OpenAPI 3.0-compatible
