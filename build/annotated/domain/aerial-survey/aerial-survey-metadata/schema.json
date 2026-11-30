@@ -17,5 +17,11 @@
       "$ref": "https://ogcincubator.github.io/bblocks-movingfeatures/build/annotated/geo/moving-features/schema/schema.json",
       "x-jsonld-id": "http://w3id.org/ogc/def/standards/moving-features/track"
     }
+  },
+  "x-bblocks-metadata": {
+    "itemIdentifier": "ogc.domain.aerial-survey.aerial-survey-metadata",
+    "register": "https://ogcincubator.github.io/bblocks-aerial-survey/build/register.json",
+    "version": "0.1",
+    "dateOfLastChange": "2026-05-23"
   }
 }

@@ -11,3 +11,8 @@ properties:
     type: array
     contains:
       const: https://stac-extensions.github.io/aerial-survey/v0.0.1/schema.json
+x-bblocks-metadata:
+  itemIdentifier: ogc.domain.aerial-survey.stac-aerial-survey
+  register: https://ogcincubator.github.io/bblocks-aerial-survey/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2026-05-23'

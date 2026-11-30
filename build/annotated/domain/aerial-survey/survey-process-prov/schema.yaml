@@ -6,3 +6,8 @@ allOf:
 - oneOf:
   - $ref: https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/observation/schema.yaml
   - $ref: https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/observationCollection/schema.yaml
+x-bblocks-metadata:
+  itemIdentifier: ogc.domain.aerial-survey.survey-process-prov
+  register: https://ogcincubator.github.io/bblocks-aerial-survey/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2026-04-20'
